@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Ambiente virtual
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Dados (não versionar — sensíveis)
+dados.csv
+
+# Artefatos de treino
+catboost_info/
+
+# Jupyter
+.ipynb_checkpoints/
